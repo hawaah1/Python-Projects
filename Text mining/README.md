@@ -31,5 +31,5 @@ Summarize the results of the analysis.
 
 ## Project Files
 
-- Text-Mining.ipynb — Python analysis notebook.
+- Text Mining.ipynb — Python analysis notebook.
 
