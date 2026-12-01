@@ -3,6 +3,12 @@
 
 ---
 
+# Python Projects
+
+![Python](https://img.shields.io/badge/Python-806B5A?style=flat-square&logo=python&logoColor=white)
+![Data Analytics](https://img.shields.io/badge/Data_Analytics-B49A80?style=flat-square)
+![Jupyter](https://img.shields.io/badge/Jupyter-4A382E?style=flat-square&logo=jupyter&logoColor=white)
+
 A collection of Python projects demonstrating data analysis, statistical exploration, predictive modeling, and text mining.
 
 These projects reflect my academic work and continued development in applying analytical methods to structured and unstructured datasets.
