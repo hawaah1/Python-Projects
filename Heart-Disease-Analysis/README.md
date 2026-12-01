@@ -1,5 +1,11 @@
 # Heart Disease Analysis
-### Exploratory Data Analysis & Predictive Modeling
+# Heart Disease Analysis
+
+![Python](https://img.shields.io/badge/Python-806B5A?style=flat-square&logo=python&logoColor=white)
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-B49A80?style=flat-square)
+![Jupyter](https://img.shields.io/badge/Jupyter-4A382E?style=flat-square&logo=jupyter&logoColor=white)
+![Healthcare Analytics](https://img.shields.io/badge/Healthcare_Analytics-806B5A?style=flat-square)
+![Logistic Regression](https://img.shields.io/badge/Logistic_Regression-B49A80?style=flat-square)
 
 ## Project Overview
 
