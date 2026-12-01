@@ -1,5 +1,4 @@
 # Predictive Analysis of Obesity Dataset
-# Predictive Analysis of Obesity
 
 ![Python](https://img.shields.io/badge/Python-806B5A?style=flat-square&logo=python&logoColor=white)
 ![Predictive Modeling](https://img.shields.io/badge/Predictive_Modeling-B49A80?style=flat-square)
