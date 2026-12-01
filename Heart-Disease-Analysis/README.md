@@ -1,5 +1,4 @@
 # Heart Disease Analysis
-# Heart Disease Analysis
 
 ![Python](https://img.shields.io/badge/Python-806B5A?style=flat-square&logo=python&logoColor=white)
 ![Machine Learning](https://img.shields.io/badge/Machine_Learning-B49A80?style=flat-square)
