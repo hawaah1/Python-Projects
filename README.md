@@ -28,7 +28,7 @@ These projects reflect my academic work and continued development in applying an
 - Logistic regression modeling
 - Evaluation of model predictions
 
-[View Project](./Heart%20Disease%20Analysis)
+[View Project](./Heartdiseaseanalysis)
 
 ---
 
@@ -49,7 +49,7 @@ These projects reflect my academic work and continued development in applying an
 - Predictive modeling
 - Model evaluation
 
-[View Project](./Predictive%20Analysis%20of%20Obesity%20Dataset)
+[View Project](./Predictiveanalysisofobesity)
 
 ---
 
@@ -64,7 +64,7 @@ These projects reflect my academic work and continued development in applying an
 
 **Tools:** Python and relevant text-processing libraries.
 
-[View Project](./Text%20Mining)
+[View Project](./TextMining)
 
 ---
 
