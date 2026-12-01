@@ -31,7 +31,7 @@ These projects reflect my academic work and continued development in applying an
 - Logistic regression modeling
 - Evaluation of model predictions
 
-[View Project](./Heart-disease-analysis)
+[View Project](./Heart-Disease-Analysis)
 
 ---
 
@@ -52,7 +52,7 @@ These projects reflect my academic work and continued development in applying an
 - Predictive modeling
 - Model evaluation
 
-[View Project](./Predictive-analysis-of-obesity)
+[View Project](./Predictive-Analysis-of-Obesity)
 
 ---
 
